@@ -4,7 +4,7 @@ Artemis Lime is a wirelessly networked [handheld game console](https://en.wikipe
 The game console is capable of loading programs and user accounts off a microSD card. If on its native m5 board it has a touchscreen GUI with 3 capacitive buttons. On other boards it operates as a USB UART terminal device with a command line variant of its user interface.
 
 ## Install
-```sh
+```shell
 $ west build -b m5stack_core2/esp32/procpu app -p
 $ west flash
 ```
