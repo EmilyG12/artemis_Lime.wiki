@@ -1,4 +1,4 @@
-The bluetooth protocol is entirely done over advertisements, and uses sequence numbers and UUIDs to implement a reliability layer over the advertisements.
+The bluetooth protocol is entirely implemented over advertisements, and uses sequence numbers and UUIDs to implement a reliability layer. Extended Advertisements are required to fulfil the data requirements of these advertisements.
 
 ## Message format
 ![Message-format](https://github.com/user-attachments/assets/110c7aaa-0638-4555-8f88-6beca45990dc).  
