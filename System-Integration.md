@@ -6,7 +6,7 @@ Used to detect player distance from the baseboard. The distance measured from th
 2. Bluetooth RSSI:
 Used to estimate the proximity of each Core2 from the baseboard. The type of data will be relative signal strength values (dBm) which will be advertised regularly from each Core2.
  
-Integration
+# Integration
 1. The two Ultrasonic Sensors are connected and interfaced via GPIO pins.
 2. RSSI Data is captured through BLE receiving on the baseboard device. The baseboard scans for advertising packets and periodically collects RSSI data from the two known Core2 addresses.
 3. The data is then processed on the base board by:
