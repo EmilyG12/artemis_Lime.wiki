@@ -20,3 +20,9 @@ There exists a number of different commands, each with their own corresponding a
 | FC_MOVE_3     | 0x13  | None
 | FC_FLEE       | 0xFF  | None
 | FC_DONE       | 0xD0  | None
+
+## Message Sequencing
+With the exception of the Initiate Command, all commands occur at expected sequence points and it is known ahead of time which device will be sending the next packet. Message detection occurs by seeing a shift in the advertising packet.
+
+Some typical sequences can be seen below:
+![Message-Sequencing](https://github.com/user-attachments/assets/c58061d0-bd09-4c58-8731-4bce582f2b69)
