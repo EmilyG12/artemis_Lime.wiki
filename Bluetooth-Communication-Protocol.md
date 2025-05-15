@@ -4,7 +4,7 @@ The bluetooth protocol is entirely done over advertisements, and uses sequence n
 ![Message-format](https://github.com/user-attachments/assets/110c7aaa-0638-4555-8f88-6beca45990dc)
 Session IDs are chosen at random when sending an initiate command and remain until the next initiate.  
 Each time a new message is sent the sequence number is incremented, and overflows to 0 when it reaches USHRT_MAX.  
-There exists a number of different commands, each with their own corresponding arguments.
+There exists a number of different commands, each with their own corresponding arguments.  
 | Command       | Hex   | Arguments
 | ------------- | ----- | -------------
 | FC_WAITING    | 0x00  | Username
