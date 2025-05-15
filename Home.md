@@ -12,3 +12,8 @@ $ west flash
 ## Dependencies
 - [Zephyr/West](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
 - `$ pip install asyncio pykwalify pyserial requests numpy pyyaml`
+
+## Contributors
+Ibtisam Aslam - 46476470  
+Emily Good - 47453311  
+Sioryn Willett - 43926200
