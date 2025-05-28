@@ -5,7 +5,7 @@ Bluetooth connection is established between player A to player B and can adverti
 
 # KPI 2
 
-
+The viewer must has an established UI which is clear of clutter and displays all required data appropriately.
 
 # KPI 3
 
