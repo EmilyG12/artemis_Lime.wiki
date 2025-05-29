@@ -5,6 +5,9 @@ ADD ROLES
 
 # Ibtisam Aslam - 46476470
 
+Responsibilities included creating a controller for the ui along with the ui screens themselves. Following that, I set the keypad matrix to allow for inputs to affect the ui, and then configured the game controller such that the keypad would directly affect it.
+
+
 ADD ROLES
 
 # Emily Good - 47453311
